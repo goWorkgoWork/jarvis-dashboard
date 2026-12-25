@@ -1,0 +1,42 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; color: #e2e8f0;
+  font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: radial-gradient(circle at top, #1e3a8a 0, #0f172a 55%);
+  min-height: 100vh;
+}
+.page { max-width: 1100px; margin: 0 auto; padding: 28px 18px 48px; }
+.eyebrow { color: #38bdf8; letter-spacing: .35em; font-weight: 700; }
+.hero h1 { font-size: clamp(40px, 9vw, 72px); margin: 8px 0; }
+.subtitle { color: #cbd5e1; line-height: 1.7; max-width: 760px; }
+.stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.stats span, .member, .column {
+  background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14);
+  border-radius: 16px; padding: 12px 16px;
+}
+.command { display: flex; gap: 10px; margin: 26px 0; }
+.command input {
+  flex: 1; min-width: 0; border-radius: 999px; border: 1px solid rgba(255,255,255,.25);
+  background: rgba(15,23,42,.75); color: #fff; padding: 14px 18px; font-size: 16px;
+}
+button {
+  border: 0; border-radius: 999px; padding: 10px 18px; cursor: pointer;
+  background: #38bdf8; color: #082f49; font-weight: 800;
+}
+.team { display: grid; grid-template-columns: repeat(auto-fit,minmax(150px,1fr)); gap: 12px; }
+.member { display: grid; gap: 5px; }
+.member small { color: #94a3b8; }
+.member em { color: #fbbf24; font-style: normal; font-size: 13px; }
+.dot { width: 10px; height: 10px; border-radius: 50%; }
+.dot.on { background: #22c55e; box-shadow: 0 0 12px #22c55e; }
+.dot.off { background: #f59e0b; }
+.board { display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 14px; margin-top: 22px; }
+.column h2 { margin-top: 2px; font-size: 18px; }
+.task {
+  display: grid; gap: 8px; background: rgba(15,23,42,.7);
+  border: 1px solid rgba(255,255,255,.12); border-radius: 14px; padding: 14px; margin-bottom: 10px;
+}
+.task small { color: #94a3b8; }
+.task span { display: flex; gap: 8px; }
+.task button { padding: 6px 12px; font-size: 13px; }
+footer { text-align: center; color: #64748b; margin-top: 30px; }
